@@ -1,6 +1,6 @@
 <?php
 
-// Tableau associatif contenant les informations des serveurs (slide 64)
+//Tableau associatif contenant les informations des serveurs (slide 64)
 $serveurs = array(
     'api-01'   => array('cpu' => 45, 'ram' => 60, 'status' => '1'),
     'api-02'   => array('cpu' => 92, 'ram' => 78, 'status' => '1'),
