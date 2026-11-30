@@ -1,5 +1,5 @@
 <?php
-// Tableau associatif vu dans le cours (slide 64)
+//Tableau associatif vu dans le cours (slide 64)
 $etudiantsNote = array('JOHN' => 9, 'BOB' => 15.5, 'RAYANE' => 7, 'ROSIE' => 13);
 // Fonction vue dans le cours (slide 71)
 function estAdmissible($note) {
